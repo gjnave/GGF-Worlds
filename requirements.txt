@@ -9,7 +9,7 @@ torchsde==0.2.6
 comfy-kitchen==0.2.35
 comfy-aimdo==0.5.5
 blake3==1.0.11
-av==18.1.0
+av==18.1.1
 triton-windows==3.6.0.post26
 pillow==13.0.0
 pyyaml==6.0.3
