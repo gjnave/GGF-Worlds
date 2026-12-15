@@ -1,0 +1,23 @@
+[
+  {
+    "repo": "tencent/Hy-Nomas",
+    "revision": "bb6a8ca451bfe84947f0ea1c6d51957f983ffffe",
+    "path": "DiT/distilled_int8/diffusion_pytorch_model_ema_0_995_int8.safetensors",
+    "size": 9059126120,
+    "sha256": "973fa409f3b009232db3c83feddc89c5326fc3a5672feb791f0989ea8bf83252"
+  },
+  {
+    "repo": "tencent/Hy-Nomas",
+    "revision": "bb6a8ca451bfe84947f0ea1c6d51957f983ffffe",
+    "path": "VAE/DCAE-V/dc-ae-v-1.0-f32t4c32-bf16.pt",
+    "size": 4277389995,
+    "sha256": "ebbee483c80890c7795a2babc06e1cb4d42564174cf3bae2b698c0589d95cc3b"
+  },
+  {
+    "repo": "Comfy-Org/Qwen-Image_ComfyUI",
+    "revision": "1f12b17be14c89b026c51a91d67c32f84bb047bc",
+    "path": "split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors",
+    "size": 9384670680,
+    "sha256": "cb5636d852a0ea6a9075ab1bef496c0db7aef13c02350571e388aea959c5c0b4"
+  }
+]
